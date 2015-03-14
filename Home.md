@@ -39,11 +39,12 @@ Included in tools.zip:
   1. Unpack tools.zip in a subfolder to where you unpacked crcstudio.zip
 Something like this:<br />
 <img src='https://github.com/jens13/custom-rom-creator-studio/wiki/img/crcstudio_file_hierarchy.png' />
+
 ## Usage ##
 Run crcstudio.exe...<br />
 <a href='https://github.com/jens13/custom-rom-creator-studio/wiki/QuickStartupGuide'>Quick startup guide</a><br />
 
-**Any questions check out the [FAQ](https://github.com/jens13/custom-rom-creator-studio/wiki/FAQ) or the thread in**<a href='http://forum.xda-developers.com/showthread.php?t=1084126'>xdadevelopers forum</a>
+**Any questions check out the [FAQ](https://github.com/jens13/custom-rom-creator-studio/wiki/FAQ) or the thread in** <a href='http://forum.xda-developers.com/showthread.php?t=1084126'>xdadevelopers forum</a>
 
 ## News ##
   * 2012-05-14: CrcStudio 1.2.0.0 released [Changes](https://github.com/jens13/custom-rom-creator-studio/wiki/Changes#1200)
